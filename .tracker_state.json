@@ -3795,10 +3795,25 @@
       "percent_change": -0.17,
       "previous_close": 25666.7,
       "snapshot_time": "2026-12-17T15:04:00+05:30"
+    },
+    {
+      "advances": 33,
+      "bucket": "2026-12-18T14:50:00+05:30",
+      "close": 25775.7,
+      "day_high": 25794.8,
+      "day_low": 25543.3,
+      "day_open": 25709.6,
+      "declines": 17,
+      "high": 25775.7,
+      "low": 25775.7,
+      "open": 25775.7,
+      "percent_change": 0.45,
+      "previous_close": 25660.25,
+      "snapshot_time": "2026-12-18T14:53:00+05:30"
     }
   ],
   "last_hold_alert_at": null,
-  "last_hourly_alert_at": "2026-12-17T15:05:52.073109+05:30",
+  "last_hourly_alert_at": "2026-12-18T14:53:41.968120+05:30",
   "last_signal_bucket": null,
   "last_signal_signature": "WAIT:NA:NA:Bullish watch"
 }
